@@ -1,9 +1,8 @@
-\# ERCOT 4CP Peak Demand Forecasting ⚡
+ERCOT 4CP Peak Demand Forecasting 
 
 
 
-\## Overview
-
+Overview
 A machine learning pipeline designed to predict ercot grid load by hour , with a emphasis on predicting the Four Coincident Peak (4CP) events for the ERCOT power grid. 
 
 
